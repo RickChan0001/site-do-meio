@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entrevista - Jean Adams | TI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050816;
+    overflow:hidden;
+    color:white;
+}
+
+.slides{
+    width:100vw;
+    height:100vh;
+    position:relative;
+}
+
+.slide{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:0;
+    left:100%;
+    padding:70px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    background:
+    radial-gradient(circle at top right,#00c3ff22,transparent 30%),
+    radial-gradient(circle at bottom left,#6f00ff22,transparent 30%),
+    linear-gradient(135deg,#050816,#0a1025,#111b40);
+    transition:.6s ease;
+}
+
+.slide.active{
+    left:0;
+}
+
+.slide.prev{
+    left:-100%;
+}
+
+.tech-grid{
+    position:absolute;
+    inset:0;
+    background-image:
+    linear-gradient(rgba(0,255,255,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,255,.05) 1px, transparent 1px);
+    background-size:40px 40px;
+    pointer-events:none;
+}
+
+h1{
+    font-size:3.5rem;
+    color:#00e5ff;
+    text-shadow:0 0 20px #00e5ff;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#00e5ff;
+    font-size:2.1rem;
+    margin-bottom:25px;
+}
+
+.question{
+    font-size:1.4rem;
+    font-weight:600;
+    color:#ffffff;
+    margin-bottom:20px;
+}
+
+.answer{
+    font-size:1.2rem;
+    line-height:1.8;
+    max-width:1100px;
+}
+
+.card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(0,229,255,.25);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:30px;
+    box-shadow:0 0 30px rgba(0,229,255,.15);
+}
+
+ul{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+li{
+    margin:10px 0;
+}
+
+.table{
+    width:700px;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+.table th,
+.table td{
+    padding:15px;
+    border:1px solid rgba(255,255,255,.2);
+    text-align:center;
+}
+
+.table th{
+    background:#00e5ff22;
+}
+
+.nav{
+    position:fixed;
+    bottom:30px;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    z-index:100;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#00e5ff;
+    color:#05101f;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px #00e5ff;
+}
+
+.counter{
+    position:fixed;
+    top:20px;
+    right:25px;
+    background:#00e5ff22;
+    padding:10px 18px;
+    border-radius:30px;
+    border:1px solid #00e5ff55;
+    color:#00e5ff;
+    font-weight:600;
+}
+
+.highlight{
+    color:#00e5ff;
+    font-weight:700;
+}
+
+.quote{
+    margin-top:20px;
+    font-size:1.3rem;
+    font-style:italic;
+    color:#8be9ff;
+}
+
+.cover{
+    text-align:center;
+}
+
+.cover p{
+    font-size:1.4rem;
+    margin-top:20px;
+    color:#c7d2fe;
+}
+
+.icon{
+    font-size:5rem;
+    margin-bottom:20px;
+}
+
+@media(max-width:900px){
+    .slide{
+        padding:30px;
+    }
+
+    h1{
+        font-size:2.3rem;
+    }
+
+    h2{
+        font-size:1.5rem;
+    }
+
+    .answer{
+        font-size:1rem;
+    }
+
+    .table{
+        width:100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="counter">
+    <span id="counter">1 / 12</span>
+</div>
+
+<div class="slides">
+
+<!-- Slide 1 -->
+<section class="slide active">
+<div class="tech-grid"></div>
+<div class="cover">
+<div class="icon">💻</div>
+<h1>Entrevista com Jean Adams</h1>
+<p>Coordenador de Infraestrutura, Banco de Dados e Cloud</p>
+<p>Trajetória, desafios e oportunidades na Tecnologia da Informação</p>
+</div>
+</section>
+
+<!-- Slide 2 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Quem é Jean Adams?</h2>
+<div class="question">
+Qual é o seu nome, idade e cargo atual na área de TI?
+</div>
+<div class="answer">
+Jean Adams, <span class="highlight">39 anos</span>, atua como
+<span class="highlight">Coordenador de Infraestrutura, Banco de Dados e Cloud</span>,
+liderando equipes e projetos tecnológicos em grandes corporações.
+</div>
+</div>
+</section>
+
+<!-- Slide 3 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Início da Carreira</h2>
+<div class="question">
+Como começou sua trajetória na área de TI?
+</div>
+<div class="answer">
+Jean afirma que não escolheu a área, mas foi escolhido por ela.
+Começou vendendo suprimentos de impressão, passou para manutenção
+de impressoras e computadores, até ingressar em uma grande corporação.
+</div>
+</div>
+</section>
+
+<!-- Slide 4 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Formação Acadêmica</h2>
+<div class="question">
+Qual é a sua formação?
+</div>
+
+<div class="answer">
+<ul>
+<li>🎓 Graduação em Sistemas de Informação</li>
+<li>📚 Pós-graduação em Banco de Dados</li>
+<li>🏆 Diversas certificações técnicas</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- Slide 5 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Competências Necessárias</h2>
+
+<div class="answer">
+<ul>
+<li>🤝 Bom relacionamento interpessoal</li>
+<li>🚀 Proatividade</li>
+<li>👥 Trabalho em equipe</li>
+<li>🗄️ Banco de Dados</li>
+<li>☁️ Cloud Computing</li>
+<li>🌐 Redes Corporativas</li>
+<li>🖥️ Infraestrutura de TI</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- Slide 6 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Evolução Profissional</h2>
+
+<div class="answer">
+<ul>
+<li>Venda de suprimentos de impressão</li>
+<li>Manutenção de impressoras</li>
+<li>Manutenção de computadores</li>
+<li>Grande corporação</li>
+<li>Especialização em Banco de Dados</li>
+<li>Certificações em Redes e Segurança</li>
+<li>Cloud Computing</li>
+<li>Coordenação de TI</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- Slide 7 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Faixa Salarial</h2>
+
+<table class="table">
+<tr>
+<th>Nível</th>
+<th>Salário</th>
+</tr>
+<tr>
+<td>Júnior</td>
+<td>R$ 2.000</td>
+</tr>
+<tr>
+<td>Pleno</td>
+<td>R$ 4.000 a R$ 5.000</td>
+</tr>
+<tr>
+<td>Sênior</td>
+<td>Acima de R$ 6.000</td>
+</tr>
+</table>
+
+</div>
+</section>
+
+<!-- Slide 8 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Piso Salarial e Mercado</h2>
+
+<div class="answer">
+Não existe uma regulamentação salarial específica para TI.
+Os valores variam conforme:
+<ul>
+<li>📍 Região</li>
+<li>🏢 Empresa</li>
+<li>🎯 Especialização</li>
+<li>📈 Experiência</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- Slide 9 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Cursos e Certificações</h2>
+
+<div class="answer">
+<ul>
+<li>💻 Desenvolvimento</li>
+<li>🗄️ Banco de Dados</li>
+<li>🌐 Redes</li>
+<li>☁️ Cloud Computing</li>
+<li>🤖 Inteligência Artificial</li>
+</ul>
+
+Hoje, a área de IA é uma das mais promissoras do mercado.
+</div>
+
+</div>
+</section>
+
+<!-- Slide 10 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Desafios e Responsabilidades</h2>
+
+<div class="answer">
+A principal responsabilidade é garantir que as operações das empresas
+não parem.
+
+<ul>
+<li>Planejamento</li>
+<li>Testes e validações</li>
+<li>Gerenciamento de riscos</li>
+<li>Implementações seguras</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- Slide 11 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Conselhos para Iniciantes</h2>
+
+<div class="answer">
+<ul>
+<li>Especialize-se em uma área</li>
+<li>Busque certificações</li>
+<li>Estude continuamente</li>
+<li>Desenvolva habilidades interpessoais</li>
+<li>Acompanhe tendências tecnológicas</li>
+</ul>
+
+<div class="quote">
+"Os profissionais mais bem-sucedidos são especialistas."
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Slide 12 -->
+<section class="slide">
+<div class="tech-grid"></div>
+<div class="card">
+<h2>Conclusão</h2>
+
+<div class="answer">
+✅ Especialização gera oportunidades<br><br>
+✅ Certificações fortalecem a carreira<br><br>
+✅ Habilidades interpessoais são essenciais<br><br>
+✅ Planejamento reduz riscos<br><br>
+✅ IA é uma das áreas mais promissoras atualmente
+</div>
+
+<div class="quote">
+"O sucesso em TI vem da combinação entre conhecimento técnico, especialização e desenvolvimento pessoal."
+</div>
+
+</div>
+</section>
+
+</div>
+
+<div class="nav">
+<button onclick="prevSlide()">◀️ Anterior</button>
+<button onclick="nextSlide()">Próximo ▶️</button>
+</div>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const counter = document.getElementById('counter');
+let current = 0;
+
+function showSlide(index){
+
+slides.forEach(slide=>{
+slide.classList.remove('active','prev');
+});
+
+if(index > 0){
+slides[index-1].classList.add('prev');
+}
+
+slides[index].classList.add('active');
+
+counter.innerText = ${index+1} / ${slides.length};
+}
+
+function nextSlide(){
+current = (current + 1) % slides.length;
+showSlide(current);
+}
+
+function prevSlide(){
+current = (current - 1 + slides.length) % slides.length;
+showSlide(current);
+}
+
+document.addEventListener('keydown',(e)=>{
+if(e.key==="ArrowRight") nextSlide();
+if(e.key==="ArrowLeft") prevSlide();
+});
+</script>
+
+</body>
+</html>
